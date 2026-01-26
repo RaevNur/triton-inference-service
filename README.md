@@ -50,6 +50,10 @@ Configuration is loaded from `config/config.yaml`. Values can be overridden by e
 | `triton.url` | `TRITON_URL` | `localhost:8001` |
 | `server.port` | `SERVER_PORT` | `8080` |
 
+## Versioning & Upgrades
+
+Using a specific Triton version? See our [Versioning Guide](docs/triton_versioning_guide.md) to ensure your client protos match your server version.
+
 ## Development
 
 ```bash
