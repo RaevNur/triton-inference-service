@@ -2,6 +2,8 @@ package api
 
 import (
 	"encoding/json"
+	_ "image/jpeg"
+	_ "image/png"
 	"io"
 	"net/http"
 	"time"
@@ -30,6 +32,7 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("/health", s.handleHealth)
 	s.mux.HandleFunc("/readiness", s.handleReadiness)
 	s.mux.HandleFunc("/api/v1/inference/generic", s.handleGenericInference)
+	s.mux.HandleFunc("/api/v1/inference/yolo", s.handleYOLOInference)
 	s.mux.Handle("/metrics", promhttp.Handler())
 }
 
